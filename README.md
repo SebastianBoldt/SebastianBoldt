@@ -9,7 +9,12 @@ I have been building native iOS apps for more than 10 years. These are the apps 
 
 <br>
 
-<a href="https://habitbe.app"><img src="assets/habitbe-preview.png" align="right" width="34%" alt="Three iPhones showing HabitBe: the weekly overview, the yearly view and a habit calendar"></a>
+<a href="https://habitbe.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/habitbe-preview-dark.png">
+    <img src="assets/habitbe-preview-light.png" align="right" width="34%" alt="Three iPhones showing HabitBe: the statistics of a habit, the Home Screen widgets and the weekly habit list">
+  </picture>
+</a>
 
 ### <img src="assets/habitbe-icon.png" width="26" align="top" alt=""> HabitBe
 
@@ -21,7 +26,12 @@ A simple weekly habit tracker for iOS without extra features. Built with TCA, Co
 
 <br clear="both">
 
-<a href="https://pianoo.app"><img src="assets/pianoo-preview.png" align="left" width="34%" alt="Three iPhones showing Pianoo: chords, scales and chord progressions"></a>
+<a href="https://pianoo.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pianoo-preview-dark.png">
+    <img src="assets/pianoo-preview-light.png" align="left" width="34%" alt="Three iPhones showing Pianoo: the chord library, chord progressions and the C minor scale">
+  </picture>
+</a>
 
 ### <img src="assets/pianoo-icon.png" width="26" align="top" alt=""> Pianoo
 
@@ -33,13 +43,18 @@ A music theory app for chords, scales and progressions, made for writing songs a
 
 <br clear="both">
 
-<a href="https://gioplus.app"><img src="assets/gioplus-preview.png" align="right" width="34%" alt="Three iPhones showing Gio+: the camera measuring an elbow angle of 101°, the progress view and the history"></a>
+<a href="https://gioplus.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gioplus-preview-dark.png">
+    <img src="assets/gioplus-preview-light.png" align="right" width="34%" alt="Three iPhones showing Gio+: the camera measuring an elbow angle of 101°, the progress view and the achievements">
+  </picture>
+</a>
 
 ### <img src="assets/gioplus-icon.png" width="26" align="top" alt=""> Gio+
 
 **Measure your range of motion.**
 
-Gio+ uses the camera to measure how far your elbow, knee or shoulder bends and straightens, and shows how your range of motion changes over time. Built with TCA, SQLiteData, Vision, WidgetKit, App Intents and SwiftUI. Coming soon.
+Gio+ uses the camera to measure how far your elbow, knee or shoulder bends and straightens, and shows how your range of motion changes over time. Built with TCA, SQLiteData, Vision, WidgetKit, App Intents and SwiftUI.
 
 [gioplus.app →](https://gioplus.app)
 
