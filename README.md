@@ -12,7 +12,7 @@ I have been building native iOS apps for more than 10 years. These are the apps 
 <a href="https://habitbe.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/habitbe-preview-dark.png">
-    <img src="assets/habitbe-preview-light.png" align="right" width="34%" alt="Three iPhones showing HabitBe: the statistics of a habit, the Home Screen widgets and the weekly habit list">
+    <img src="assets/habitbe-preview-light.png" align="right" width="40%" alt="Three slanted iPhones showing HabitBe: the statistics of a habit, the Home Screen widgets and the weekly habit list">
   </picture>
 </a>
 
@@ -29,7 +29,7 @@ A simple weekly habit tracker for iOS without extra features. Built with TCA, Co
 <a href="https://pianoo.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pianoo-preview-dark.png">
-    <img src="assets/pianoo-preview-light.png" align="left" width="34%" alt="Three iPhones showing Pianoo: the chord library, chord progressions and the C minor scale">
+    <img src="assets/pianoo-preview-light.png" align="left" width="40%" alt="Three slanted iPhones showing Pianoo: the chord library, chord progressions and the C minor scale">
   </picture>
 </a>
 
@@ -46,7 +46,7 @@ A music theory app for chords, scales and progressions, made for writing songs a
 <a href="https://gioplus.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/gioplus-preview-dark.png">
-    <img src="assets/gioplus-preview-light.png" align="right" width="34%" alt="Three iPhones showing Gio+: the camera measuring an elbow angle of 101°, the progress view and the achievements">
+    <img src="assets/gioplus-preview-light.png" align="right" width="40%" alt="Three slanted iPhones showing Gio+: the camera measuring an elbow angle of 101°, the progress view and the achievements">
   </picture>
 </a>
 
